@@ -1,26 +1,28 @@
-👋 Hi, I’m @palkingshuk
-👀 I’m interested in Web developement
-🌱 I’m currently learning DSA and web developement
-📫 How to reach me Twitter | LeetCode | LinkedIn
-enter image description here
+# Hi, I'm Kingshuk 👋
 
-🐍 My Contributions 🐍
+I'm learning machine learning by building things from scratch. Before that I worked
+mostly on web development with React, Node.js and MongoDB.
 
-snake eating my contributions
+**Right now:** working through Andrej Karpathy's *Neural Networks: Zero to Hero*, and
+writing up each lecture in [zero-to-hero-codealong](https://github.com/palkingshuk/zero-to-hero-codealong).
 
+## Machine learning
 
+| Project | What it is |
+|---|---|
+| [zero-to-hero-codealong](https://github.com/palkingshuk/zero-to-hero-codealong) | A small automatic gradient engine and neural network in plain Python, with notes |
+| [Digit recognizer](https://github.com/palkingshuk/Digit_recognizer-using-ML-technique) | Handwritten digit classifier for Kaggle. Best single model: 98.2% in 5-fold cross-validation |
+| [ML](https://github.com/palkingshuk/ML) | Notebooks on regression, gradient descent, classification and K-means, many from scratch |
 
-<!--
-**palkingshuk/palkingshuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Web development
 
-Here are some ideas to get you started:
+| Project | What it is |
+|---|---|
+| [AI Resume Architect](https://github.com/palkingshuk/AI-Resume-Architect) | Chat-based resume builder with React, TypeScript and the Gemini API |
+| [TweetChirp](https://github.com/palkingshuk/TweetChirp) | Twitter-style app with posts, likes and follows (MongoDB, Express, React, Node.js) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+
+- **Machine learning:** Python, NumPy, scikit-learn, Matplotlib, Jupyter
+- **Web:** JavaScript, React, Redux Toolkit, Node.js, Express, MongoDB, Tailwind CSS
+- **Also:** C++ for data structures and algorithms
