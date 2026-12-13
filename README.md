@@ -1,6 +1,7 @@
 # Kingshuk Pal
 
-AI/ML engineer focused on LLMs and generative AI. Previously a data scientist at Infogain.
+AI/ML engineer focused on LLMs and generative AI. Currently a postgrad at IIT Bombay,
+previously a data scientist at Infogain.
 
 **Right now:** working through Andrej Karpathy's *Neural Networks: Zero to Hero*, from
 backpropagation up to building a GPT. Code and notes are in
