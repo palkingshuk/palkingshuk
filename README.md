@@ -1,10 +1,9 @@
-# Hi, I'm Kingshuk 👋
+# Kingshuk Pal
 
-I'm working towards AI/ML engineering, with a focus on generative AI. I like to build
-things from scratch first, so I understand what the libraries are doing.
+AI/ML engineer focused on LLMs and generative AI. Previously a data scientist at Infogain.
 
-**Right now:** working through Andrej Karpathy's *Neural Networks: Zero to Hero*, from a
-tiny gradient engine up to building a GPT. I write up each lecture in
+**Right now:** working through Andrej Karpathy's *Neural Networks: Zero to Hero*, from
+backpropagation up to building a GPT. Code and notes are in
 [zero-to-hero-codealong](https://github.com/palkingshuk/zero-to-hero-codealong).
 
 ## Projects
@@ -16,8 +15,7 @@ tiny gradient engine up to building a GPT. I write up each lecture in
 | [Digit recognizer](https://github.com/palkingshuk/Digit_recognizer-using-ML-technique) | Handwritten digit classifier for Kaggle. Best single model: 98.2% in 5-fold cross-validation |
 | [ML](https://github.com/palkingshuk/ML) | Notebooks on regression, gradient descent, classification and K-means, many from scratch |
 
-## Tools I use
+## Tools
 
 - **Machine learning:** Python, NumPy, pandas, scikit-learn, XGBoost, LightGBM, Matplotlib, Jupyter
-- **Generative AI:** Gemini API
 - **Building apps:** TypeScript, React, Node.js
